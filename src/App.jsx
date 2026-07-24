@@ -6,6 +6,7 @@ import Header from "./Components/Header";
 import Hero from './Components/Hero';
 import Footer from './Components/Footer';
 
+
 import Home from "./pages/Home";
 import Booking from "./pages/Booking";
 import Manage from "./pages/Manage";
